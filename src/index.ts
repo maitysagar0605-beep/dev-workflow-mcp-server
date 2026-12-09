@@ -1,6 +1,6 @@
 import { Hono } from "hono";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
-import { createWorkflowMcpServer } from "../src/server.js";
+import { createWorkflowMcpServer } from "./server.js";
 
 const app = new Hono();
 
