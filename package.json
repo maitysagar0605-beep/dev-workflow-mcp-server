@@ -5,7 +5,8 @@
   "description": "TypeScript MCP Server for Developer Workflows",
   "scripts": {
     "build": "tsc",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
   },
   "keywords": [],
   "author": "Sagar Maity",
@@ -20,6 +21,7 @@
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vercel": "^68.7.0"
+    "vercel": "^68.7.0",
+    "vitest": "^5.1.2"
   }
 }
